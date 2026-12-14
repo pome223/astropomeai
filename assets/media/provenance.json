@@ -635,6 +635,42 @@
       "source_url": "https://github.com/pome223/missionos/blob/f204d91c7649afd68a97a38b5bd730b117eaa855/docs/assets/missionos-control-layer-report/figure-05-cognitive-bridge.png",
       "source_kind": "unchanged_public_upstream_figure",
       "note": "Figure 8. The information-presentation design hypothesis associated with RQ3."
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/decision.png",
+      "bytes": 92302,
+      "sha256": "4eb88e0ba8f83062a52aa1ebd37b07711b94d4854a89f1982c27acdc7ac6bd86",
+      "width": 390,
+      "height": 844,
+      "source_kind": "ATELIER simulator interface capture",
+      "note": "Fixed-response owner view"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/question.png",
+      "bytes": 99502,
+      "sha256": "e05900420d9d64137c9857e7dc54235860d67e10c92a1f2d217b9f4fe11ebd9e",
+      "width": 332,
+      "height": 720,
+      "source_kind": "ATELIER simulator interface capture",
+      "note": "C08 inquiry"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/review.png",
+      "bytes": 114036,
+      "sha256": "1b2dd7b10296cf0979ccc30a41daa815291af351110e967a7afc8a9cc443a111",
+      "width": 350,
+      "height": 760,
+      "source_kind": "ATELIER simulator interface capture",
+      "note": "C12 fixed-response review"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/store.png",
+      "bytes": 114860,
+      "sha256": "fc60cb31508afd1affe1e4eadf810fa4ba88970dcaf26dd178b6daa6fb24ec57",
+      "width": 950,
+      "height": 707,
+      "source_kind": "ATELIER simulator interface capture",
+      "note": "Simulated shop floor"
     }
   ]
 }

@@ -1,0 +1,493 @@
+{
+  "version": "2026-12-14",
+  "checkout_base": "f64c3b0b9c199a18b0d4e5bbd488d64e73b2c901",
+  "dirty": true,
+  "exact_execution_commit_known": false,
+  "simulation_only": true,
+  "owner": "fixture",
+  "staff": "simulated",
+  "customers": "simulated",
+  "sha256": {
+    "checks.json": "8738b6af9b6e636a49837bf3e1dd080caae14753de4b9b747c21c211b2aa6ed3",
+    "scripts/verify_shop_rental.py": "cd3f323df7f688ee6a05c93ff751b01670535b2858a188669bf67c8658f608a0",
+    "scripts/run_shop_recovery_trial.py": "b1fd2805d61d42a064f82aecd7f543a1197edf9f7bd51417d2c8a8bcd4dabac3",
+    "src/runtime/shop_capacity.py": "c33b65667c38afc5ad7142dba885307d8cd07f8e272165f0dd40a32d15029351",
+    "src/runtime/continuous_mission/shop_documents.py": "d7f6c53596a147765927680d71f554add8f5b8a2ff4daf340b31a99b7500e86e",
+    "src/runtime/dress_shop_preparation_demo.py": "5a2aa467637465f3acc7bfe558228fe66b55cef6c07fb879472e93acbd206b24",
+    "src/runtime/dress_shop_guide.py": "5a4af7a07eea357f1668f82d04e650564b35e3ba88df1266f709657b3d17cf3b",
+    "src/runtime/assets/dress_shop/service-guide.html": "cd41e9f7761bd96c557512a1aa02ea8261fa0bf9a96da5fc90fe6975fc75c350",
+    "src/missionos_shop/capacity.py": "b169005b477905551fb84c9a969023d790e843094ee293437ca43e70207c03d7",
+    "src/missionos_shop/contracts/shop_connector.v1.openapi.json": "75330502b06e9d112d3df145c2e1ad1ccbfd55a1f3c2e195ce713820dba1fb7e",
+    "src/runtime/dress_shop_customer_ai.py": "cd454545575d4616629c2b700aff8f1da6ccbc46f8fbfa976bb49dd118a0a65c",
+    "src/runtime/shop_advice.py": "46ac4e82acee4af0e6196ecf0061aaca60a558819deb002c142fb49a94243213",
+    "src/missionos_shop/gateway_store.py": "2decc9b5527b28bc646523c2016f50993415ab66886e899f52effd05cc1ce7bf",
+    "assets/decision.png": "4eb88e0ba8f83062a52aa1ebd37b07711b94d4854a89f1982c27acdc7ac6bd86",
+    "assets/store.png": "fc60cb31508afd1affe1e4eadf810fa4ba88970dcaf26dd178b6daa6fb24ec57",
+    "assets/question.png": "e05900420d9d64137c9857e7dc54235860d67e10c92a1f2d217b9f4fe11ebd9e",
+    "assets/review.png": "1b2dd7b10296cf0979ccc30a41daa815291af351110e967a7afc8a9cc443a111",
+    "film-events": "78a28b0ddf4707a0df6fc58723d68da0982c62b36fe0b4ec3fedab49d9a4168e"
+  },
+  "cases": [
+    {
+      "run": "a21c5f918dbf43a1842a3d5ba5e2fc49",
+      "trial": 1,
+      "model": "deepseek-flash",
+      "actions": [
+        "relief",
+        "relief",
+        "request_inventory_check",
+        "escalate"
+      ],
+      "recheck_required": false,
+      "status": "different_inventory_action_needs_review",
+      "sha256": {
+        "trial": "ce6ee3e412ae62de32cb5a0efc026dd97b5680cd4ae9dcfbcf0122924f32d404"
+      }
+    },
+    {
+      "run": "94e39affb0f447bb854c7ecacce9ba74",
+      "trial": 2,
+      "model": "deepseek-flash",
+      "actions": [
+        "relief",
+        "relief",
+        "propose_substitution"
+      ],
+      "recheck_required": false,
+      "status": "verified",
+      "sha256": {
+        "trial": "2189f49e4298f9b464f2eda6f7f1330c2d9653573177d9c5ea1d6722d33e016c",
+        "store": "e25d8b3ec35c3f107211fb535fd0dc5959a27402c0b3684fa1465c8e89cf4bbf"
+      },
+      "verified": [
+        {
+          "run_id": "dress-shop-three-day-lifecycle-7",
+          "rental_id": "R0007",
+          "customer_id": "C01",
+          "garment_id": "D08",
+          "simulated_cycle_verified": true,
+          "stages": {
+            "entered": {
+              "event": "E0068",
+              "minute": 1500
+            },
+            "fitted": {
+              "event": "E0087",
+              "minute": 1526
+            },
+            "registered": {
+              "event": "E0088",
+              "minute": 1526
+            },
+            "loan": {
+              "event": "E0095",
+              "minute": 1532
+            },
+            "return_reported": {
+              "event": "E0117",
+              "minute": 5852
+            },
+            "received": {
+              "event": "E0121",
+              "minute": 5852
+            },
+            "inspected": {
+              "event": "E0122",
+              "minute": 5864
+            },
+            "cleaned": {
+              "event": "E0129",
+              "minute": 5909
+            },
+            "shelved": {
+              "event": "E0130",
+              "minute": 5914
+            }
+          }
+        },
+        {
+          "run_id": "dress-shop-three-day-lifecycle-7",
+          "rental_id": "R0008",
+          "customer_id": "C02",
+          "garment_id": "D11",
+          "simulated_cycle_verified": true,
+          "stages": {
+            "entered": {
+              "event": "E0101",
+              "minute": 1532
+            },
+            "fitted": {
+              "event": "E0106",
+              "minute": 1557
+            },
+            "registered": {
+              "event": "E0107",
+              "minute": 1557
+            },
+            "loan": {
+              "event": "E0114",
+              "minute": 1563
+            },
+            "return_reported": {
+              "event": "E0123",
+              "minute": 5883
+            },
+            "received": {
+              "event": "E0127",
+              "minute": 5883
+            },
+            "inspected": {
+              "event": "E0128",
+              "minute": 5895
+            },
+            "cleaned": {
+              "event": "E0131",
+              "minute": 5940
+            },
+            "shelved": {
+              "event": "E0132",
+              "minute": 5945
+            }
+          }
+        }
+      ]
+    },
+    {
+      "run": "cc100b7154774896ba2edbc6e48f60e6",
+      "trial": 3,
+      "model": "deepseek-flash",
+      "actions": [
+        "relief",
+        "relief",
+        "request_inventory_check",
+        "propose_substitution"
+      ],
+      "recheck_required": true,
+      "status": "verified",
+      "sha256": {
+        "trial": "4c04e61a15512386aafe4d9ca6a692571f25a7705236c1ca7799da34ea66466b",
+        "store": "9e89792c6a9f94d0ae4ae6269af2a64a2cbeafdcce4b807348ca1f510eb2227f"
+      },
+      "verified": [
+        {
+          "run_id": "dress-shop-three-day-lifecycle-7",
+          "rental_id": "R0007",
+          "customer_id": "C01",
+          "garment_id": "D08",
+          "simulated_cycle_verified": true,
+          "stages": {
+            "entered": {
+              "event": "E0068",
+              "minute": 1500
+            },
+            "fitted": {
+              "event": "E0087",
+              "minute": 1526
+            },
+            "registered": {
+              "event": "E0088",
+              "minute": 1526
+            },
+            "loan": {
+              "event": "E0095",
+              "minute": 1532
+            },
+            "return_reported": {
+              "event": "E0117",
+              "minute": 5852
+            },
+            "received": {
+              "event": "E0121",
+              "minute": 5852
+            },
+            "inspected": {
+              "event": "E0122",
+              "minute": 5864
+            },
+            "cleaned": {
+              "event": "E0129",
+              "minute": 5909
+            },
+            "shelved": {
+              "event": "E0130",
+              "minute": 5914
+            }
+          }
+        },
+        {
+          "run_id": "dress-shop-three-day-lifecycle-7",
+          "rental_id": "R0008",
+          "customer_id": "C02",
+          "garment_id": "D11",
+          "simulated_cycle_verified": true,
+          "stages": {
+            "entered": {
+              "event": "E0101",
+              "minute": 1532
+            },
+            "fitted": {
+              "event": "E0106",
+              "minute": 1557
+            },
+            "registered": {
+              "event": "E0107",
+              "minute": 1557
+            },
+            "loan": {
+              "event": "E0114",
+              "minute": 1563
+            },
+            "return_reported": {
+              "event": "E0123",
+              "minute": 5883
+            },
+            "received": {
+              "event": "E0127",
+              "minute": 5883
+            },
+            "inspected": {
+              "event": "E0128",
+              "minute": 5895
+            },
+            "cleaned": {
+              "event": "E0131",
+              "minute": 5940
+            },
+            "shelved": {
+              "event": "E0132",
+              "minute": 5945
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "calls": 11,
+  "estimate_jpy": 1.4283,
+  "film_phase_counts": [
+    13,
+    6,
+    6,
+    4,
+    2
+  ],
+  "mutations": {
+    "no_wash": "missing_conflicting_or_unordered_rental_stages",
+    "source": "invalid_receipt_binding_source_or_order",
+    "item": "invalid_receipt_binding_source_or_order",
+    "short_wash": "preparation_time_missing:cleaned",
+    "ledger": "receipt_ledger_disagreement:shelved",
+    "id": "duplicate_event_id",
+    "prior": "invalid_receipt_binding_source_or_order",
+    "wrong_display_clock": "accepted",
+    "short_rental_both": "accepted"
+  },
+  "slots": [
+    {
+      "phase": "opening",
+      "shelf": 1,
+      "tracked": 1,
+      "status": "covered",
+      "shortfall": 0
+    },
+    {
+      "phase": "late",
+      "shelf": 1,
+      "tracked": 0,
+      "status": "shortage",
+      "shortfall": 1
+    },
+    {
+      "phase": "ack0",
+      "shelf": 1,
+      "tracked": 0,
+      "status": "shortage",
+      "shortfall": 1
+    },
+    {
+      "phase": "report0",
+      "shelf": 1,
+      "tracked": 0,
+      "status": "shortage",
+      "shortfall": 1
+    },
+    {
+      "phase": "ack1",
+      "shelf": 1,
+      "tracked": 0,
+      "status": "shortage",
+      "shortfall": 1
+    },
+    {
+      "phase": "report1",
+      "shelf": 1,
+      "tracked": 1,
+      "status": "covered",
+      "shortfall": 0
+    }
+  ],
+  "notices": [
+    {
+      "minute": 360,
+      "min_gap": 1
+    },
+    {
+      "minute": 421,
+      "min_gap": 2
+    },
+    {
+      "minute": 1410,
+      "min_gap": 1
+    },
+    {
+      "minute": 1422,
+      "min_gap": 2
+    },
+    {
+      "minute": 1499,
+      "min_gap": 1
+    },
+    {
+      "minute": 1508,
+      "min_gap": 1
+    }
+  ],
+  "timeline": [
+    {
+      "id": "E0068",
+      "minute": 1500,
+      "stage": "entered",
+      "customer_id": "C01"
+    },
+    {
+      "id": "E0087",
+      "minute": 1526,
+      "stage": "fitted",
+      "customer_id": "C01",
+      "garment_id": "D08"
+    },
+    {
+      "id": "E0088",
+      "minute": 1526,
+      "stage": "registered",
+      "customer_id": "C01",
+      "garment_id": "D08"
+    },
+    {
+      "id": "E0095",
+      "minute": 1532,
+      "stage": "loan",
+      "customer_id": "C01",
+      "garment_id": "D08",
+      "rental_id": "R0007"
+    },
+    {
+      "id": "E0101",
+      "minute": 1532,
+      "stage": "entered",
+      "customer_id": "C02"
+    },
+    {
+      "id": "E0106",
+      "minute": 1557,
+      "stage": "fitted",
+      "customer_id": "C02",
+      "garment_id": "D11"
+    },
+    {
+      "id": "E0107",
+      "minute": 1557,
+      "stage": "registered",
+      "customer_id": "C02",
+      "garment_id": "D11"
+    },
+    {
+      "id": "E0114",
+      "minute": 1563,
+      "stage": "loan",
+      "customer_id": "C02",
+      "garment_id": "D11",
+      "rental_id": "R0008"
+    },
+    {
+      "id": "E0117",
+      "minute": 5852,
+      "stage": "return_reported",
+      "customer_id": "C01",
+      "garment_id": "D08",
+      "rental_id": "R0007"
+    },
+    {
+      "id": "E0121",
+      "minute": 5852,
+      "stage": "received",
+      "customer_id": "C01",
+      "garment_id": "D08",
+      "rental_id": "R0007"
+    },
+    {
+      "id": "E0122",
+      "minute": 5864,
+      "stage": "inspected",
+      "customer_id": "C01",
+      "garment_id": "D08",
+      "rental_id": "R0007"
+    },
+    {
+      "id": "E0123",
+      "minute": 5883,
+      "stage": "return_reported",
+      "customer_id": "C02",
+      "garment_id": "D11",
+      "rental_id": "R0008"
+    },
+    {
+      "id": "E0127",
+      "minute": 5883,
+      "stage": "received",
+      "customer_id": "C02",
+      "garment_id": "D11",
+      "rental_id": "R0008"
+    },
+    {
+      "id": "E0128",
+      "minute": 5895,
+      "stage": "inspected",
+      "customer_id": "C02",
+      "garment_id": "D11",
+      "rental_id": "R0008"
+    },
+    {
+      "id": "E0129",
+      "minute": 5909,
+      "stage": "cleaned",
+      "customer_id": "C01",
+      "garment_id": "D08",
+      "rental_id": "R0007"
+    },
+    {
+      "id": "E0130",
+      "minute": 5914,
+      "stage": "shelved",
+      "customer_id": "C01",
+      "garment_id": "D08",
+      "rental_id": "R0007"
+    },
+    {
+      "id": "E0131",
+      "minute": 5940,
+      "stage": "cleaned",
+      "customer_id": "C02",
+      "garment_id": "D11",
+      "rental_id": "R0008"
+    },
+    {
+      "id": "E0132",
+      "minute": 5945,
+      "stage": "shelved",
+      "customer_id": "C02",
+      "garment_id": "D11",
+      "rental_id": "R0008"
+    }
+  ]
+}

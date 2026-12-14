@@ -1,0 +1,58 @@
+{
+  "schema": "astropome.manuscript_publication.v1",
+  "published": "2026-12-14",
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "figures_per_language": 9,
+  "tables_per_language": 8,
+  "references_per_language": 20,
+  "files": [
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/decision.png",
+      "bytes": 92302,
+      "sha256": "4eb88e0ba8f83062a52aa1ebd37b07711b94d4854a89f1982c27acdc7ac6bd86"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/question.png",
+      "bytes": 99502,
+      "sha256": "e05900420d9d64137c9857e7dc54235860d67e10c92a1f2d217b9f4fe11ebd9e"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/review.png",
+      "bytes": 114036,
+      "sha256": "1b2dd7b10296cf0979ccc30a41daa815291af351110e967a7afc8a9cc443a111"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/assets/store.png",
+      "bytes": 114860,
+      "sha256": "fc60cb31508afd1affe1e4eadf810fa4ba88970dcaf26dd178b6daa6fb24ec57"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/atelier-en.md",
+      "bytes": 43927,
+      "sha256": "358baefb078019d65b3501bdffb830376e7d89696dd6bcc4eb34a6772d956a74"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/atelier-ja.md",
+      "bytes": 58266,
+      "sha256": "f7c20cba737e10e65f417dce04e358ee62770f50da2b50b886b7c236c98f72f4"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/capacity-checks.json",
+      "bytes": 518081,
+      "sha256": "8d206b75c31b99edf35ed9db5504aa162e148bd252cc78e928d2201973c6b64d"
+    },
+    {
+      "path": "/publications/missionos-atelier-20261214/evidence.json",
+      "bytes": 12766,
+      "sha256": "267977cb907107713767925eaca1634c4f4dedf0304c3fbab54475f4ce5925b1"
+    }
+  ],
+  "original_zip": {
+    "path": "/publications/missionos-atelier-20261214.zip",
+    "bytes": 1444299,
+    "sha256": "dc47760ab9137ee8bdd9e0e259b8a1f7ce37c50c5eaa06abdde8c7c777dcd215"
+  }
+}

@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://astropomeai.com'
 MISSION_SHA = '7f0128491ac1e998c05580b50707ee8cab7543c6'
-ORDER = ['missionos-control-layer', 'missionos-control-layer-ja', 'building-missionos', 'mission-assurance', 'world-model-stacking', 'robot-manipulation-repair', 'quadruped-delivery', 'urban-drone-recovery', 'temporal-landing-decisions', 'maritime-mission-assurance', 'starship-mission-simulation', 'dna-observation-design', 'dna-replication-completion', 'dna-initiation-mechanisms']
+ORDER = ['missionos-atelier', 'missionos-atelier-ja', 'missionos-control-layer', 'missionos-control-layer-ja', 'building-missionos', 'mission-assurance', 'world-model-stacking', 'robot-manipulation-repair', 'quadruped-delivery', 'urban-drone-recovery', 'temporal-landing-decisions', 'maritime-mission-assurance', 'starship-mission-simulation', 'dna-observation-design', 'dna-replication-completion', 'dna-initiation-mechanisms']
 MEDIA_MARKER = re.compile(r'<!--\s*media:([^\s<>]+)\s*-->')
 JAPANESE_CHAR = re.compile(r'[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff々〆]')
 JA_LABELS = {
@@ -130,6 +130,8 @@ def footer(language='en'):
 def document(title, description, path, body, schema=None, library=False, media=False, language='en', translations=None):
     metadata = '' if not schema else '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     metadata += ''.join(f'<link rel="alternate" hreflang="{e(item["language"])}" href="{BASE}{e(item["url"])}">' for item in translations or [])
+    if path in ('/research/missionos-atelier/', '/research/missionos-atelier-ja/'):
+        metadata += '<link rel="stylesheet" href="/assets/atelier.css"><script src="/assets/atelier.js" defer></script>'
     if media:
         metadata += '<script src="/assets/media.js" defer></script>'
     return f'''<!doctype html>
